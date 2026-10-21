@@ -23,13 +23,13 @@ export default function Privacidade() {
       </header>
       <main className="max-w-3xl mx-auto px-4 sm:px-6 py-12">
         <h1 className="text-3xl md:text-4xl font-bold text-[#1e3a5f]">Política de Privacidade do Otimizzi PDV</h1>
-        <p className="mt-3 text-slate-500 text-sm">Última atualização: 20 de outubro de 2026</p>
+        <p className="mt-3 text-slate-500 text-sm">Última atualização: 21 de outubro de 2026</p>
 
         <p className="mt-6 text-slate-700 leading-relaxed">
           O Otimizzi PDV é o aplicativo do sistema de automação comercial da Otimizzi para lojas: venda com
           emissão de NFC-e e NF-e, consulta de preço e estoque, cadastro de produtos, conferência de estoque,
           clientes e fiado, e o acompanhamento do dia da loja pela gerência. Esta política explica quais dados o
-          aplicativo usa, para quê, e quais são os seus direitos pela Lei Geral de Proteção de Dados (LGPD, Lei
+          aplicativo (para iPhone e Android) usa, para quê, e quais são os seus direitos pela Lei Geral de Proteção de Dados (LGPD, Lei
           13.709/2018).
         </p>
 
@@ -50,7 +50,8 @@ export default function Privacidade() {
           <p>
             <strong>Dos operadores:</strong> o nome, o papel (operador, gerente) e o PIN de acesso, cadastrados
             pela loja. O PIN é conferido pelo servidor e nunca fica gravado no aparelho, a não ser quando o próprio
-            operador liga a entrada com Face ID — aí ele fica guardado nas Chaves do iPhone, protegido pela biometria.
+            operador liga a entrada com Face ID no iPhone — aí ele fica guardado nas Chaves do iPhone, protegido pela
+            biometria. No Android o PIN não é guardado: a credencial do aparelho fica cifrada no armazenamento do sistema.
           </p>
           <p>
             <strong>Dos clientes da loja:</strong> nome, CPF ou CNPJ, telefone, e-mail e endereço, quando a loja os
@@ -59,9 +60,9 @@ export default function Privacidade() {
           </p>
           <p>
             <strong>Do aparelho:</strong> o aplicativo usa a câmera para ler códigos de barras e o QR Code de
-            pareamento (a leitura é feita no próprio iPhone) e para fotografar produtos — a foto só sai do aparelho
+            pareamento (a leitura é feita no próprio aparelho) e para fotografar produtos — a foto só sai do aparelho
             quando alguém salva a foto no cadastro. Se a gerência ligar os avisos no celular, o aplicativo envia ao
-            servidor da loja o identificador de notificações que a Apple dá ao aparelho, só para entregar esses avisos.
+            servidor da loja o identificador de notificações que a Apple dá ao iPhone, só para entregar esses avisos.
           </p>
         </Secao>
 
@@ -99,7 +100,7 @@ export default function Privacidade() {
         <Secao titulo="Modo de demonstração">
           <p>
             Em &quot;Experimentar sem servidor&quot;, o aplicativo funciona com uma loja de demonstração dentro do
-            próprio iPhone: nada é enviado, emitido ou cobrado.
+            próprio aparelho: nada é enviado, emitido ou cobrado.
           </p>
         </Secao>
 
