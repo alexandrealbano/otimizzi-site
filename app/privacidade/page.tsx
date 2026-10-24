@@ -115,7 +115,7 @@ export default function Privacidade() {
 
         <Secao titulo="Contato">
           <p id="contato">
-            E-mail: <a className="text-[#1e3a5f] underline" href="mailto:alexandrealbano@me.com">alexandrealbano@me.com</a>
+            E-mail: <a className="text-[#1e3a5f] underline" href="mailto:contato@otimizzi.com">contato@otimizzi.com</a>
             <br />
             WhatsApp: <a className="text-[#1e3a5f] underline" href="https://wa.me/5588999974367">(88) 99997-4367</a>
           </p>
