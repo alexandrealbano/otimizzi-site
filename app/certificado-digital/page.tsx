@@ -3,9 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Certificado Digital e-CPF e e-CNPJ em Cruz - CE | Otimizzi",
+  title: "Certificado Digital e-CPF e e-CNPJ em Cruz - CE | AR Otimizzi",
   description:
-    "Emissão e renovação de Certificado Digital e-CPF e e-CNPJ (A1 e A3) em Cruz - CE. Para emitir NF-e e NFC-e, acessar a Receita, o eSocial e assinar documentos com validade jurídica.",
+    "A Otimizzi é Autoridade de Registro (AR) credenciada no ITI, vinculada à AC VALID. Emissão e renovação de Certificado Digital e-CPF e e-CNPJ (A1 e A3) em Cruz - CE, com validação presencial na loja ou na sua empresa.",
   alternates: { canonical: "/certificado-digital" },
 };
 
@@ -60,14 +60,15 @@ export default function CertificadoDigital() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
               <span className="text-purple-300 font-bold text-xs uppercase tracking-widest bg-purple-500/10 px-3 py-1 rounded-full border border-purple-500/20">
-                Certificado Digital ICP-Brasil
+                Autoridade de Registro credenciada no ITI · ICP-Brasil
               </span>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mt-4 mb-6">
                 Seu Certificado Digital <span className="whitespace-nowrap">e-CPF</span> ou <span className="whitespace-nowrap">e-CNPJ</span>, sem complicação
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-2xl">
-                Emita ou renove o seu certificado com atendimento próximo, aqui em Cruz - CE. A gente orienta sobre o
-                modelo certo, confere os documentos com você e acompanha tudo até o certificado estar funcionando.
+                A Otimizzi é uma <strong className="text-white">Autoridade de Registro (AR) credenciada no ITI</strong>,
+                vinculada à AC VALID. Você emite ou renova o seu certificado direto com quem faz a validação, aqui em
+                Cruz - CE, sem intermediários.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
@@ -92,8 +93,47 @@ export default function CertificadoDigital() {
           </div>
         </section>
 
+        {/* DIFERENCIAL: AUTORIDADE DE REGISTRO */}
+        <section className="py-20 bg-white border-b border-slate-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
+              <div className="lg:col-span-2">
+                <div className="w-16 h-16 bg-purple-600 text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg">
+                  <svg className="w-9 h-9" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-4">Somos a própria Autoridade de Registro</h2>
+                <p className="text-slate-600 leading-relaxed mb-4">
+                  Na ICP-Brasil, só uma Autoridade de Registro credenciada pode fazer a validação presencial de quem
+                  solicita um certificado digital. A Otimizzi é uma delas: credenciada no ITI (Instituto Nacional de
+                  Tecnologia da Informação) e vinculada às cadeias da AC VALID.
+                </p>
+                <p className="text-slate-600 leading-relaxed">
+                  Isso quer dizer que o seu atendimento não é repassado para terceiros. Quem confere os seus documentos,
+                  faz a validação e entrega o certificado é a nossa própria equipe de agentes de registro.
+                </p>
+              </div>
+              <div className="lg:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                {[
+                  ["🏛️", "Credenciada no ITI", "AR habilitada na Infraestrutura de Chaves Públicas Brasileira, seguindo as normas da ICP-Brasil."],
+                  ["🔗", "Vinculada à AC VALID", "Certificados emitidos pela AC VALID, uma das autoridades certificadoras da ICP-Brasil."],
+                  ["🧬", "Validação presencial com biometria", "Agentes de registro treinados e autorizados confirmam a sua identidade com segurança."],
+                  ["🏢", "Atendimento na sua empresa", "Fazemos a validação na nossa loja ou vamos até a sua casa ou escritório."],
+                  ["⚡", "Emissão e teste com você", "Liberada a emissão, a gente instala e testa o certificado para conferir que está tudo certo."],
+                  ["🤝", "Sem intermediários", "Fale direto com a AR que vai atender você, do pedido ao certificado funcionando."],
+                ].map(([icone, titulo, texto]) => (
+                  <div key={titulo} className="bg-purple-50/60 p-5 rounded-xl border border-purple-100">
+                    <div className="text-2xl mb-2">{icone}</div>
+                    <h3 className="font-bold text-[#1e3a5f] mb-1">{titulo}</h3>
+                    <p className="text-slate-600 text-sm leading-relaxed">{texto}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* PARA QUE SERVE */}
-        <section className="py-20 bg-white">
+        <section className="py-20 bg-slate-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-4">Para que serve o Certificado Digital?</h2>
             <p className="text-slate-600 mb-14 max-w-2xl mx-auto">
@@ -109,7 +149,7 @@ export default function CertificadoDigital() {
                 ["⚖️", "Processos e licitações", "Acesse sistemas do Judiciário e participe de pregões e licitações eletrônicas."],
                 ["🏦", "Bancos e cartórios", "Use em serviços bancários, registros e demais sistemas que exigem identificação ICP-Brasil."],
               ].map(([icone, titulo, texto]) => (
-                <div key={titulo} className="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm">
+                <div key={titulo} className="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
                   <div className="text-2xl mb-3">{icone}</div>
                   <h3 className="font-bold text-[#1e3a5f] mb-2">{titulo}</h3>
                   <p className="text-slate-600 text-sm leading-relaxed">{texto}</p>
@@ -210,14 +250,14 @@ export default function CertificadoDigital() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-4">Como emitir com a Otimizzi</h2>
             <p className="text-slate-600 mb-14 max-w-2xl mx-auto">
-              Um processo simples, com acompanhamento do começo ao fim.
+              Um processo simples, feito do começo ao fim pela nossa própria AR.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
               {[
                 ["1", "Chame no WhatsApp", "Conte se é e-CPF ou e-CNPJ e para que vai usar. Indicamos o modelo certo para você."],
                 ["2", "Separe os documentos", "Enviamos a lista exata do que levar. A gente confere tudo antes, para não haver retrabalho."],
-                ["3", "Validação", "Fazemos a validação da sua identidade, como exigem as normas da ICP-Brasil."],
-                ["4", "Certificado funcionando", "Ajudamos a instalar e a configurar no seu computador ou no sistema da sua loja."],
+                ["3", "Validação presencial", "Nosso agente de registro confirma a sua identidade com biometria, na loja ou na sua empresa."],
+                ["4", "Emissão e instalação", "Emitimos, instalamos e testamos o certificado no seu computador ou no sistema da sua loja."],
               ].map(([n, titulo, texto]) => (
                 <div key={n} className="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm">
                   <div className="w-10 h-10 rounded-full bg-purple-600 text-white font-bold flex items-center justify-center mb-4">
@@ -246,7 +286,7 @@ export default function CertificadoDigital() {
               <span className="text-[#f5a623] font-bold text-xs uppercase tracking-widest">Tudo num lugar só</span>
               <h2 className="text-3xl font-extrabold mt-2 mb-4">Certificado + Sistema de Automação Comercial</h2>
               <p className="text-purple-100 leading-relaxed">
-                Vai começar a emitir nota fiscal? A Otimizzi entrega o e-CNPJ e o sistema de PDV com NFC-e e NF-e já
+                Vai começar a emitir nota fiscal? Como AR credenciada e empresa de automação, a Otimizzi entrega o e-CNPJ e o sistema de PDV com NFC-e e NF-e já
                 configurados juntos. Um só atendimento, sem ficar no meio entre o emissor do certificado e a empresa
                 do sistema.
               </p>
@@ -276,6 +316,8 @@ export default function CertificadoDigital() {
             <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-10 text-center">Dúvidas frequentes</h2>
             <div className="space-y-4">
               {[
+                ["O que é uma Autoridade de Registro (AR)?", "É a entidade credenciada na ICP-Brasil responsável por validar presencialmente a identidade de quem solicita o certificado e encaminhar a emissão à Autoridade Certificadora. A Otimizzi é AR credenciada no ITI e vinculada à AC VALID."],
+                ["Vocês atendem na minha empresa?", "Sim. Além do atendimento na nossa loja, em Cruz - CE, fazemos a validação externa: o nosso agente de registro vai até a sua casa ou escritório. Combine pelo WhatsApp."],
                 ["Qual a diferença entre e-CPF e e-CNPJ?", "O e-CPF identifica uma pessoa física; o e-CNPJ identifica uma empresa. Para emitir nota fiscal em nome da empresa, o certificado necessário é o e-CNPJ."],
                 ["Quais documentos preciso levar?", "Em geral, documento oficial com foto e CPF do titular e, para o e-CNPJ, os documentos de constituição da empresa. Como a lista varia conforme o caso, enviamos a relação exata no atendimento pelo WhatsApp."],
                 ["Qual a validade do certificado?", "Depende do modelo escolhido. O A1 costuma ter validade de 1 ano; o A3 permite prazos maiores. Explicamos as opções disponíveis na hora de emitir."],
@@ -297,9 +339,9 @@ export default function CertificadoDigital() {
         {/* CTA FINAL */}
         <section className="bg-white py-20 text-center">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-6">Emita seu Certificado Digital com a Otimizzi</h2>
+            <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-6">Emita seu Certificado Digital direto com a AR</h2>
             <p className="text-lg text-slate-600 mb-10">
-              Atendimento pelo WhatsApp e na nossa loja: Rua 6 de Abril, 466, Loja 08 — Centro, Cruz - CE.
+              Atendimento pelo WhatsApp, na sua empresa ou na nossa loja: Rua 6 de Abril, 466, Loja 08 — Centro, Cruz - CE.
             </p>
             <a
               href={WHATSAPP_CERTIFICADO}
@@ -330,6 +372,7 @@ export default function CertificadoDigital() {
           <a href="/dpn.pdf" target="_blank" rel="noopener noreferrer" className="hover:text-[#f5a623] transition-colors">Declaração de Práticas de Negócios (DPN)</a>
           <a href="/dpc-ac-validv5.pdf" target="_blank" rel="noopener noreferrer" className="hover:text-[#f5a623] transition-colors">DPC - AC VALID V5</a>
         </p>
+        <p className="mb-3 text-slate-500">AR Otimizzi — Autoridade de Registro credenciada no ITI, vinculada à AC VALID (ICP-Brasil).</p>
         <p>&copy; {new Date().getFullYear()} Otimizzi Certificados Digitais. Todos os direitos reservados.</p>
         <p className="mt-2 text-slate-600 font-mono">CNPJ: 32.381.563/0001-63 | Cruz - CE</p>
       </footer>

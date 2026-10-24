@@ -249,8 +249,9 @@ export default function AutomacaoComercial() {
               <span className="text-[#f5a623] font-bold text-xs uppercase tracking-widest">Tudo num lugar só</span>
               <h2 className="text-3xl font-extrabold mt-2 mb-4">Sistema + Certificado Digital e-CNPJ</h2>
               <p className="text-purple-100 leading-relaxed">
-                Para emitir nota fiscal, sua empresa precisa de um Certificado Digital válido. Na Otimizzi você resolve
-                os dois no mesmo atendimento: emitimos o e-CNPJ e já deixamos instalado no sistema.
+                Para emitir nota fiscal, sua empresa precisa de um Certificado Digital válido. A Otimizzi é Autoridade
+                de Registro credenciada no ITI, então você resolve os dois no mesmo atendimento: emitimos o e-CNPJ e já
+                deixamos instalado no sistema.
               </p>
             </div>
             <div className="flex flex-col gap-3">
@@ -278,7 +279,7 @@ export default function AutomacaoComercial() {
             <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-10 text-center">Dúvidas frequentes</h2>
             <div className="space-y-4">
               {[
-                ["Preciso de Certificado Digital para emitir NFC-e e NF-e?", "Sim. A emissão de nota fiscal eletrônica exige um Certificado Digital e-CNPJ válido. A Otimizzi emite o certificado e o instala no sistema para você."],
+                ["Preciso de Certificado Digital para emitir NFC-e e NF-e?", "Sim. A emissão de nota fiscal eletrônica exige um Certificado Digital e-CNPJ válido. Como Autoridade de Registro credenciada no ITI, a Otimizzi emite o certificado e o instala no sistema para você."],
                 ["Funciona com a minha maquininha e com Pix?", "O sistema se integra a maquininhas (TEF/POS) e a instituições de pagamento como Mercado Pago e Banco Inter, com Pix confirmado na tela. Confirmamos a compatibilidade com o seu equipamento na demonstração."],
                 ["Dá para vender pelo celular?", "Sim. O aplicativo Otimizzi PDV, para iPhone e Android, faz vendas com NFC-e e NF-e, consulta de preço e estoque e cadastro de produtos, ligado ao sistema da loja."],
                 ["Vocês ajudam a migrar do meu sistema atual?", "Sim. Acompanhamos a troca de sistema, o cadastro de produtos e o treinamento da equipe para a loja continuar vendendo."],

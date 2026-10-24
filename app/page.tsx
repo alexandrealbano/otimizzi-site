@@ -189,6 +189,7 @@ export default function Home() {
                 <p className="text-gray-600 text-sm leading-relaxed">
                   Emissão ágil e segura de Certificados Digitais para Pessoa Física (e-CPF) e Jurídica (e-CNPJ). Autenticidade, integridade e validade jurídica para seus documentos e transações fiscais.
                 </p>
+                <p className="mt-3 text-xs font-bold text-purple-700">Autoridade de Registro credenciada no ITI, vinculada à AC VALID.</p>
                 <a href="/certificado-digital" className="mt-4 inline-flex items-center text-xs font-bold text-purple-700 hover:text-purple-900 transition-colors bg-purple-50 px-3 py-1.5 rounded-lg border border-purple-100">
                   Ver tipos de certificado e como emitir →
                 </a>
@@ -213,13 +214,16 @@ export default function Home() {
                 <div className="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
                 </div>
+                <span className="self-start text-[10px] font-bold uppercase tracking-wider text-purple-700 bg-purple-50 border border-purple-200 px-2.5 py-1 rounded-full mb-3">
+                  AR credenciada no ITI · AC VALID
+                </span>
                 <h3 className="text-2xl font-bold text-[#1e3a5f] mb-2">Certificado Digital</h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-5">
                   e-CPF e e-CNPJ, modelos A1 e A3. Para emitir nota fiscal, acessar a Receita e o eSocial e assinar documentos com validade jurídica.
                 </p>
                 <ul className="space-y-2 text-sm text-slate-700 mb-8">
-                  <li><span className="text-purple-600 font-bold">✓</span> Orientação para escolher o modelo certo</li>
-                  <li><span className="text-purple-600 font-bold">✓</span> Conferência dos documentos antes da validação</li>
+                  <li><span className="text-purple-600 font-bold">✓</span> Emissão direto com a Autoridade de Registro, sem intermediários</li>
+                  <li><span className="text-purple-600 font-bold">✓</span> Validação na nossa loja ou na sua empresa</li>
                   <li><span className="text-purple-600 font-bold">✓</span> Instalação no computador ou no sistema da loja</li>
                 </ul>
                 <div className="mt-auto flex flex-col sm:flex-row gap-3">
