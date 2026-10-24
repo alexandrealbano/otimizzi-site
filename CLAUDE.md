@@ -27,8 +27,9 @@ npm run lint    # eslint (flat config; runs bare `eslint`, no path arg)
 
 Every route is one self-contained `page.tsx`. There is **no** `components/` directory, no `src/` directory, and no shared layout beyond the root one. Sections (header, hero, cards, contact, footer) live inline as JSX blocks separated by Portuguese comments. Keep this pattern unless explicitly asked to refactor.
 
-- `app/page.tsx` — homepage. Sections carry **numbered** comments: `{/* 1. CABEÇALHO (Header) */}` … `{/* 6. RODAPÉ (Footer) */}`. Contains a native `<details>` mobile menu (no client JS), hero, three floating circular cards (all three link to a page), "Nossos Pilares de Otimização" (4 pilares), segmented WhatsApp contact cards, full footer.
-- `app/automacao/page.tsx` — landing page for the commercial automation product line, reached from the homepage's "Sistemas de Automação & TI" circular card (`href="/automacao"`). Uses **unnumbered** uppercase comments (`{/* HERO SECTION - AUTOMAÇÃO */}`). Has its own simplified header and footer — it does not reuse the homepage's.
+- `app/page.tsx` — homepage. Sections carry **numbered** comments: `{/* 1. CABEÇALHO (Header) */}` … `{/* 7. RODAPÉ (Footer) */}`. Contains a native `<details>` mobile menu (no client JS), hero (with CTAs to `/certificado-digital` and `/automacao`), three floating circular cards (all three link to a page), "Nossos Pilares de Otimização" (4 pilares), a dark "Venda mais e fique em dia com o fisco" highlight with Certificado + Automação cards, segmented WhatsApp contact cards, full footer.
+- `app/automacao/page.tsx` — landing page for the commercial automation product line, reached from the homepage's "Sistemas de Automação & TI" circular card (`href="/automacao"`). Uses **unnumbered** uppercase comments (`{/* HERO SECTION - AUTOMAÇÃO */}`). Has its own simplified header and footer — it does not reuse the homepage's. Also has an "Otimizzi PDV" app section (features taken from `/privacidade` and `/suporte`), implantação steps, a combo section cross-selling `/certificado-digital`, a `<details>` FAQ and a floating WhatsApp button.
+- `app/certificado-digital/page.tsx` — landing page for digital certificates (e-CPF/e-CNPJ, A1/A3), reached from the "Certificados Digitais" card and nav. Same structure as `/automacao`: uses-of-certificate grid, type cards, steps, a combo section cross-selling the automation system, `<details>` FAQ, floating WhatsApp button. No prices or validity promises beyond generic A1/A3 descriptions — don't invent any.
 - `app/energia-solar/page.tsx` — landing page for the solar line, reached from the homepage's "Soluções Fotovoltaicas" card. Same structure as `/automacao` (own header/footer, WhatsApp CTA with a pre-filled `?text=` message). The four steps and the three audience cards are generic, built from the homepage copy; no figures (kWp, years, client counts) are claimed — don't invent any.
 - `app/privacidade/page.tsx` and `app/suporte/page.tsx` — privacy policy and support pages for the **Otimizzi PDV** mobile app (URLs required by app stores). Narrow single-column layout, own minimal header. Contact e-mail is `contato@otimizzi.com`.
 - `app/layout.tsx` — root layout; sets `metadataBase`, canonical, Open Graph (`public/og-image.png`) and loads the Geist fonts as CSS variables. Each page other than the home exports its own `metadata`.
@@ -61,7 +62,7 @@ Because of `output: 'export'`, server-only Next.js features are unavailable: no 
 
 ### Contact flows
 
-All contact is via `wa.me` deep links — there is no form. Three numbers, segmented by business line; keep them attached to the right segment:
+All contact is via `wa.me` deep links — there is no form. Landing pages define `WHATSAPP_*` constants with a pre-filled `?text=` starting "Olá! Vim pelo site da Otimizzi…" so the team can tell which page/CTA a lead came from. Three numbers, segmented by business line; keep them attached to the right segment:
 
 | Segment | Number | Link |
 | --- | --- | --- |
