@@ -27,6 +27,23 @@ export default function Home() {
             <a href="#contato" className="hover:text-[#f5a623] transition-colors pb-1">Contato</a>
           </nav>
 
+          {/* Menu Mobile (sem JS: usa <details> nativo) */}
+          <details className="lg:hidden relative group">
+            <summary
+              aria-label="Abrir menu"
+              className="list-none cursor-pointer p-2 text-[#1e3a5f] [&::-webkit-details-marker]:hidden"
+            >
+              <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </summary>
+            <nav className="absolute right-0 mt-3 w-60 bg-white rounded-xl shadow-xl border border-slate-100 py-2 flex flex-col font-semibold text-sm text-[#1e3a5f]">
+              <a href="#" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Início</a>
+              <a href="#solucoes" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Nossas Soluções</a>
+              <a href="#certificados" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Certificados Digitais</a>
+              <a href="/automacao" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Automação Comercial</a>
+              <a href="#contato" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Contato</a>
+            </nav>
+          </details>
+
           {/* Botão de Orçamento */}
           <div className="hidden md:block">
             <a 
@@ -275,6 +292,16 @@ export default function Home() {
                   className="hover:text-[#f5a623] transition-colors"
                 >
                   DPC - AC VALID V5
+                </a>
+              </li>
+              <li>
+                <a href="/privacidade" className="hover:text-[#f5a623] transition-colors">
+                  Política de Privacidade do Otimizzi PDV
+                </a>
+              </li>
+              <li>
+                <a href="/suporte" className="hover:text-[#f5a623] transition-colors">
+                  Suporte do Otimizzi PDV
                 </a>
               </li>
             </ul>

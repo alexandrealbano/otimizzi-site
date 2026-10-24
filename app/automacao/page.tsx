@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Automação Comercial | Otimizzi",
+  description:
+    "Sistemas de automação comercial com PDV, emissão de NFC-e e NF-e, controle de estoque e integração com Pix e maquininhas. Varejo, atacado, indústrias e restaurantes.",
+  alternates: { canonical: "/automacao" },
+};
 
 export default function AutomacaoComercial() {
   return (
@@ -8,7 +17,7 @@ export default function AutomacaoComercial() {
       <header className="bg-white shadow-sm sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
           <div className="flex-shrink-0">
-            <a href="/">
+            <Link href="/">
               <Image
                 src="/logo_nome.png"
                 alt="Otimizzi Logo"
@@ -16,10 +25,10 @@ export default function AutomacaoComercial() {
                 height={55}
                 className="object-contain"
               />
-            </a>
+            </Link>
           </div>
           <nav className="flex space-x-6 font-semibold text-sm text-[#1e3a5f]">
-            <a href="/" className="hover:text-[#f5a623] transition-colors">Voltar ao Início</a>
+            <Link href="/" className="hover:text-[#f5a623] transition-colors">Voltar ao Início</Link>
             <a href="#segmentos" className="hover:text-[#f5a623] transition-colors">Segmentos</a>
             <a href="#recursos" className="hover:text-[#f5a623] transition-colors">Recursos</a>
           </nav>
@@ -79,7 +88,7 @@ export default function AutomacaoComercial() {
                 </div>
                 <h3 className="text-2xl font-bold text-[#1e3a5f] mb-3">Emissão Fiscal Descomplicada</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Fique 100% em dia com o fisco de forma automatizada. Nossos sistemas estão totalmente preparados para a emissão instantânea de **Cupom Fiscal (NFC-e)** e **Nota Fiscal Eletrônica (NF-e)**, tornando o fechamento de vendas muito mais ágil e sem burocracias.
+                  Fique 100% em dia com o fisco de forma automatizada. Nossos sistemas estão totalmente preparados para a emissão instantânea de <strong>Cupom Fiscal (NFC-e)</strong> e <strong>Nota Fiscal Eletrônica (NF-e)</strong>, tornando o fechamento de vendas muito mais ágil e sem burocracias.
                 </p>
               </div>
 
@@ -90,7 +99,7 @@ export default function AutomacaoComercial() {
                 </div>
                 <h3 className="text-2xl font-bold text-[#1e3a5f] mb-3">Integração Completa com Meios de Pagamento</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Conecte seu ponto de venda (PDV) diretamente às principais maquininhas de cartão (TEF/POS) e carteiras digitais. Receba pagamentos via **Pix automatizado com confirmação em tela**, cartões de crédito e débito, reduzindo erros operacionais e fraudes no caixa.
+                  Conecte seu ponto de venda (PDV) diretamente às principais maquininhas de cartão (TEF/POS) e carteiras digitais. Receba pagamentos via <strong>Pix automatizado com confirmação em tela</strong>, cartões de crédito e débito, reduzindo erros operacionais e fraudes no caixa.
                 </p>
               </div>
 
@@ -173,6 +182,10 @@ export default function AutomacaoComercial() {
 
       {/* FOOTER SIMPLIFICADO */}
       <footer className="bg-slate-950 text-slate-400 py-8 border-t border-slate-900 text-center text-xs">
+        <p className="mb-3 space-x-4">
+          <a href="/privacidade" className="hover:text-[#f5a623] transition-colors">Política de Privacidade</a>
+          <a href="/suporte" className="hover:text-[#f5a623] transition-colors">Suporte</a>
+        </p>
         <p>&copy; {new Date().getFullYear()} Otimizzi Automação Comercial. Todos os direitos reservados.</p>
         <p className="mt-2 text-slate-600 font-mono">CNPJ: 32.381.563/0001-63 | Cruz - CE</p>
       </footer>

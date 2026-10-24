@@ -13,8 +13,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://otimizzi.com"),
   title: "Otimizzi | Energia Inteligente e Automação",
   description: "Soluções completas em energia solar fotovoltaica, automação e certificação digital.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    siteName: "Otimizzi",
+    title: "Otimizzi | Energia Inteligente e Automação",
+    description: "Energia solar fotovoltaica, automação comercial, materiais elétricos e certificados digitais em Cruz - CE.",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Otimizzi" }],
+  },
 };
 
 export default function RootLayout({
@@ -24,7 +34,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="pt-BR"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Suporte | Otimizzi PDV",
@@ -10,7 +11,7 @@ export default function Suporte() {
     <div className="min-h-screen bg-slate-50 font-sans text-slate-900">
       <header className="bg-white shadow-sm">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
-          <a href="/" className="font-bold text-[#1e3a5f]">Otimizzi</a>
+          <Link href="/" className="font-bold text-[#1e3a5f]">Otimizzi</Link>
           <a href="/privacidade" className="text-sm font-semibold text-[#1e3a5f] hover:text-[#f5a623]">Privacidade</a>
         </div>
       </header>
