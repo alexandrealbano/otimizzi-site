@@ -39,6 +39,7 @@ export default function Home() {
               <a href="#" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Início</a>
               <a href="#solucoes" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Nossas Soluções</a>
               <a href="#certificados" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Certificados Digitais</a>
+              <a href="/energia-solar" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Energia Solar</a>
               <a href="/automacao" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Automação Comercial</a>
               <a href="#contato" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Contato</a>
             </nav>
@@ -93,10 +94,10 @@ export default function Home() {
             </a>
 
             {/* Card 3 - Energia Solar */}
-            <div className="bg-white rounded-full p-8 shadow-xl flex flex-col items-center text-center w-64 h-64 justify-center border-4 border-slate-50 hover:scale-105 transition-transform cursor-pointer">
-              <svg className="w-14 h-14 text-[#f5a623] mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+            <a href="/energia-solar" className="bg-white rounded-full p-8 shadow-xl flex flex-col items-center text-center w-64 h-64 justify-center border-4 border-slate-50 hover:scale-105 transition-transform cursor-pointer group">
+              <svg className="w-14 h-14 text-[#f5a623] mb-3 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
               <h3 className="text-xl font-bold text-[#1e3a5f]">Soluções<br/>Fotovoltaicas</h3>
-            </div>
+            </a>
 
           </div>
         </section>
