@@ -21,6 +21,10 @@ const WHATSAPP_COMBO =
   "https://wa.me/5588999974367?text=" +
   encodeURIComponent("Olá! Vim pelo site da Otimizzi e quero o sistema de automação comercial junto com o Certificado Digital.");
 
+// Compra online: a página de planos e pagamento fica no sistema de assinaturas (Mac Studio),
+// porque o GitHub Pages só serve páginas estáticas. Ver docs/venda-pelo-site.md do assinaturas.
+const ASSINAR_ONLINE = "https://sistema.otimizzi.com/assinar";
+
 export default function AutomacaoComercial() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans text-slate-900 scroll-smooth">
@@ -45,6 +49,7 @@ export default function AutomacaoComercial() {
             <a href="#recursos" className="hover:text-[#f5a623] transition-colors">Recursos</a>
             <a href="#app" className="hover:text-[#f5a623] transition-colors">App no Celular</a>
             <a href="#duvidas" className="hover:text-[#f5a623] transition-colors">Dúvidas</a>
+            <a href="#assinar" className="hover:text-[#f5a623] transition-colors">Assinar</a>
           </nav>
           <div>
             <a 
@@ -81,6 +86,12 @@ export default function AutomacaoComercial() {
               >
                 Solicitar uma Demonstração Gratuita
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+              </a>
+              <a
+                href={ASSINAR_ONLINE}
+                className="mt-4 sm:mt-0 sm:ml-4 border-2 border-white/70 text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-[#1e3a5f] transition-colors inline-flex items-center gap-2"
+              >
+                Assinar Online Agora
               </a>
             </div>
           </div>
@@ -216,6 +227,35 @@ export default function AutomacaoComercial() {
           </div>
         </section>
 
+        {/* ASSINE ONLINE */}
+        <section id="assinar" className="bg-white py-16 border-y border-slate-100">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-3">Assine online e comece hoje</h2>
+            <p className="text-slate-600 mb-10 max-w-2xl mx-auto">
+              Sem burocracia: escolha o plano, pague no cartão de crédito e receba o acesso na hora, por e-mail e WhatsApp.
+            </p>
+            <div className="grid gap-6 md:grid-cols-3 text-left mb-10">
+              {[
+                ["1", "Escolha o plano", "Veja os planos e o que cada um inclui."],
+                ["2", "Pague no cartão", "Mensalidade no cartão de crédito, sem fidelidade."],
+                ["3", "Crie o seu usuário", "O link chega na hora e a sua loja já nasce pronta para vender."],
+              ].map(([n, t, d]) => (
+                <div key={n} className="rounded-xl bg-slate-50 p-6 border border-slate-100">
+                  <div className="w-9 h-9 rounded-full bg-purple-600 text-white font-bold flex items-center justify-center mb-3">{n}</div>
+                  <h3 className="font-bold text-[#1e3a5f] mb-1">{t}</h3>
+                  <p className="text-sm text-slate-600">{d}</p>
+                </div>
+              ))}
+            </div>
+            <a
+              href={ASSINAR_ONLINE}
+              className="bg-[#f5a623] text-[#1e3a5f] px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-500 transition-colors shadow-md inline-block"
+            >
+              Ver Planos e Assinar
+            </a>
+          </div>
+        </section>
+
         {/* IMPLANTAÇÃO */}
         <section className="py-20 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -311,6 +351,12 @@ export default function AutomacaoComercial() {
               className="bg-purple-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-purple-700 transition-colors shadow-md inline-block"
             >
               Falar com o Nosso Suporte Comercial
+            </a>
+            <a
+              href={ASSINAR_ONLINE}
+              className="mt-4 sm:mt-0 sm:ml-4 bg-[#f5a623] text-[#1e3a5f] px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-500 transition-colors shadow-md inline-block"
+            >
+              Assinar Online
             </a>
           </div>
         </section>
