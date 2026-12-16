@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Automação Comercial | Otimizzi",
+  title: "Otimizzi PDV: Sistema de Automação Comercial | Otimizzi",
   description:
     "Sistemas de automação comercial com PDV, emissão de NFC-e e NF-e, controle de estoque e integração com Pix e maquininhas. Varejo, atacado, indústrias e restaurantes.",
   alternates: { canonical: "/automacao" },
@@ -70,7 +70,7 @@ export default function AutomacaoComercial() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="max-w-3xl">
               <span className="text-purple-400 font-bold text-xs uppercase tracking-widest bg-purple-500/10 px-3 py-1 rounded-full border border-purple-500/20">
-                Sistemas Comerciais Inteligentes
+                Otimizzi PDV · Automação Comercial
               </span>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mt-4 mb-6">
                 Simplifique a Gestão da sua Empresa com a Otimizzi

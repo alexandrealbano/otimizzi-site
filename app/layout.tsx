@@ -14,15 +14,15 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://otimizzi.com"),
-  title: "Otimizzi | Energia Inteligente e Automação",
-  description: "Soluções completas em energia solar fotovoltaica, automação e certificação digital.",
+  title: "Otimizzi PDV e Certificado Digital em Cruz - CE | Otimizzi",
+  description: "Sistema Otimizzi PDV com NFC-e, NF-e, estoque e Pix para a sua loja, e Certificado Digital e-CPF e e-CNPJ direto com a Autoridade de Registro, em Cruz - CE.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "pt_BR",
     siteName: "Otimizzi",
-    title: "Otimizzi | Energia Inteligente e Automação",
-    description: "Energia solar fotovoltaica, automação comercial, materiais elétricos e certificados digitais em Cruz - CE.",
+    title: "Otimizzi PDV e Certificado Digital em Cruz - CE | Otimizzi",
+    description: "Sistema para a sua loja com NFC-e, NF-e, estoque e Pix, e Certificado Digital e-CPF e e-CNPJ em Cruz - CE.",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Otimizzi" }],
   },
 };
