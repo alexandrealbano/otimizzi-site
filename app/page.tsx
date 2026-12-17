@@ -1,8 +1,8 @@
 import Image from "next/image";
 
-const WHATSAPP_DEMONSTRACAO =
+const WHATSAPP_SISTEMA =
   "https://wa.me/5588999974367?text=" +
-  encodeURIComponent("Olá! Vim pelo site da Otimizzi e quero agendar uma demonstração gratuita do sistema.");
+  encodeURIComponent("Olá! Vim pelo site da Otimizzi e quero conhecer o sistema Otimizzi PDV.");
 
 const WHATSAPP_CERTIFICADO =
   "https://wa.me/5588999974367?text=" +
@@ -11,9 +11,6 @@ const WHATSAPP_CERTIFICADO =
 const WHATSAPP_COMBO =
   "https://wa.me/5588999974367?text=" +
   encodeURIComponent("Olá! Vim pelo site da Otimizzi e quero o sistema Otimizzi PDV junto com o Certificado Digital.");
-
-// Planos e pagamento ficam no sistema de assinaturas (ver app/automacao/page.tsx).
-const ASSINAR_ONLINE = "https://sistema.otimizzi.com/assinar";
 
 export default function Home() {
   return (
@@ -39,7 +36,7 @@ export default function Home() {
             <a href="#" className="hover:text-[#f5a623] transition-colors pb-1">Início</a>
             <a href="/automacao" className="hover:text-[#f5a623] transition-colors pb-1">Otimizzi PDV</a>
             <a href="/certificado-digital" className="hover:text-[#f5a623] transition-colors pb-1">Certificado Digital</a>
-            <a href={ASSINAR_ONLINE} className="hover:text-[#f5a623] transition-colors pb-1">Planos</a>
+            <a href="/automacao#planos" className="hover:text-[#f5a623] transition-colors pb-1">Planos</a>
             <a href="#contato" className="hover:text-[#f5a623] transition-colors pb-1">Contato</a>
           </nav>
 
@@ -55,7 +52,7 @@ export default function Home() {
               <a href="#" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Início</a>
               <a href="/automacao" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Otimizzi PDV</a>
               <a href="/certificado-digital" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Certificado Digital</a>
-              <a href={ASSINAR_ONLINE} className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Planos</a>
+              <a href="/automacao#planos" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Planos</a>
               <a href="#contato" className="px-5 py-3 hover:bg-slate-50 hover:text-[#f5a623] transition-colors">Contato</a>
             </nav>
           </details>
@@ -85,10 +82,12 @@ export default function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
-                  href={ASSINAR_ONLINE}
+                  href={WHATSAPP_SISTEMA}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="bg-[#f5a623] text-[#1e3a5f] px-6 py-3 rounded-lg font-bold hover:bg-yellow-500 transition-colors shadow-lg text-center"
                 >
-                  Ver Planos do Otimizzi PDV
+                  Quero o Otimizzi PDV
                 </a>
                 <a
                   href={WHATSAPP_CERTIFICADO}
@@ -119,7 +118,7 @@ export default function Home() {
                 </span>
                 <span>
                   <span className="block text-xl font-bold text-[#1e3a5f] mb-1">Certificado Digital</span>
-                  <span className="block text-sm text-slate-600 leading-relaxed">e-CPF e e-CNPJ, modelos A1 e A3. Validação na nossa loja ou na sua empresa.</span>
+                  <span className="block text-sm text-slate-600 leading-relaxed">e-CPF e e-CNPJ, modelos A1 e A3. Validação na nossa loja, em Cruz - CE.</span>
                   <span className="block mt-3 text-sm font-bold text-purple-700">Ver tipos e como emitir →</span>
                 </span>
               </a>
@@ -143,7 +142,7 @@ export default function Home() {
                 ["Controle de estoque", "Consulte preço e estoque pela câmera do celular e confira tudo com a loja aberta."],
                 ["Clientes e fiado", "Registre clientes, vendas no fiado e envie orçamentos."],
                 ["O dia da loja no celular", "A gerência acompanha vendas e caixas, com avisos no celular."],
-                ["Implantação e suporte local", "Ajudamos na troca de sistema, treinamos a equipe e atendemos aqui em Cruz - CE."],
+                ["Suporte pelo WhatsApp", "Você fala com a equipe da Otimizzi, aqui em Cruz - CE."],
               ].map(([titulo, texto]) => (
                 <li key={titulo} className="bg-slate-50 p-6 rounded-xl border border-slate-100">
                   <h3 className="font-bold text-[#1e3a5f] mb-2">{titulo}</h3>
@@ -153,18 +152,18 @@ export default function Home() {
             </ul>
             <div className="flex flex-col sm:flex-row sm:items-center gap-4">
               <a
-                href={ASSINAR_ONLINE}
+                href="/automacao#planos"
                 className="bg-[#f5a623] text-[#1e3a5f] px-6 py-3 rounded-lg font-bold hover:bg-yellow-500 transition-colors text-center shadow-md"
               >
-                Ver Planos e Assinar
+                Ver Planos e Preços
               </a>
               <a
-                href={WHATSAPP_DEMONSTRACAO}
+                href={WHATSAPP_SISTEMA}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-purple-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-purple-700 transition-colors text-center shadow-md"
               >
-                Agendar Demonstração Gratuita
+                Falar sobre o Otimizzi PDV
               </a>
               <a href="/automacao" className="text-purple-700 font-bold text-sm hover:text-purple-900 transition-colors text-center sm:ml-2">
                 Ver todos os recursos →
@@ -184,7 +183,7 @@ export default function Home() {
               <ul className="space-y-3 text-sm text-slate-700 mb-8">
                 {[
                   "Emissão sem intermediários, do pedido à instalação",
-                  "Validação presencial na nossa loja ou na sua empresa",
+                  "Validação presencial na nossa loja, em Cruz - CE",
                   "Instalação no computador ou no sistema da loja",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-2">
@@ -257,7 +256,7 @@ export default function Home() {
               
               {/* Card Contato Otimizzi PDV */}
               <a 
-                href={WHATSAPP_DEMONSTRACAO} 
+                href={WHATSAPP_SISTEMA} 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="bg-white p-6 rounded-xl shadow-sm hover:shadow-md border border-slate-200 flex flex-col items-center hover:border-purple-300 transition-all group"
@@ -266,7 +265,7 @@ export default function Home() {
                   <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                 </div>
                 <h4 className="font-bold text-[#1e3a5f] mb-1">Otimizzi PDV e Informática</h4>
-                <p className="text-xs text-slate-500 mb-4">Sistema para a loja, planos e demonstração</p>
+                <p className="text-xs text-slate-500 mb-4">Sistema para a sua loja</p>
                 <span className="text-purple-600 font-bold text-sm bg-purple-50 px-4 py-1.5 rounded-full">(88) 9 9997-4367</span>
               </a>
 

@@ -13,17 +13,13 @@ const WHATSAPP_AUTOMACAO =
   "https://wa.me/5588999974367?text=" +
   encodeURIComponent("Olá! Vim pelo site da Otimizzi e quero conhecer o sistema de automação comercial.");
 
-const WHATSAPP_DEMONSTRACAO =
-  "https://wa.me/5588999974367?text=" +
-  encodeURIComponent("Olá! Vim pelo site da Otimizzi e quero agendar uma demonstração gratuita do sistema.");
-
 const WHATSAPP_COMBO =
   "https://wa.me/5588999974367?text=" +
   encodeURIComponent("Olá! Vim pelo site da Otimizzi e quero o sistema de automação comercial junto com o Certificado Digital.");
 
-// Compra online: a página de planos e pagamento fica no sistema de assinaturas (Mac Studio),
-// porque o GitHub Pages só serve páginas estáticas. Ver docs/venda-pelo-site.md do assinaturas.
-const ASSINAR_ONLINE = "https://sistema.otimizzi.com/assinar";
+const whatsappPlano = (plano: string) =>
+  "https://wa.me/5588999974367?text=" +
+  encodeURIComponent(`Olá! Vim pelo site da Otimizzi e quero o plano ${plano} do Otimizzi PDV.`);
 
 export default function AutomacaoComercial() {
   return (
@@ -48,10 +44,10 @@ export default function AutomacaoComercial() {
             <a href="#segmentos" className="hover:text-[#f5a623] transition-colors">Segmentos</a>
             <a href="#recursos" className="hover:text-[#f5a623] transition-colors">Recursos</a>
             <a href="#app" className="hover:text-[#f5a623] transition-colors">App no Celular</a>
+            <a href="#planos" className="hover:text-[#f5a623] transition-colors">Planos</a>
             <a href="#duvidas" className="hover:text-[#f5a623] transition-colors">Dúvidas</a>
-            <a href="#assinar" className="hover:text-[#f5a623] transition-colors">Assinar</a>
           </nav>
-          <div>
+          <div className="hidden sm:block">
             <a 
               href={WHATSAPP_AUTOMACAO} 
               target="_blank" 
@@ -79,19 +75,13 @@ export default function AutomacaoComercial() {
                 Soluções completas de automação comercial para otimizar suas vendas, controlar estoque e emitir documentos fiscais com rapidez, segurança e total estabilidade.
               </p>
               <a 
-                href={WHATSAPP_DEMONSTRACAO} 
+                href={WHATSAPP_AUTOMACAO} 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-[#f5a623] text-[#1e3a5f] px-8 py-3 rounded-lg font-bold hover:bg-yellow-500 transition-colors inline-flex items-center gap-2 shadow-lg"
               >
-                Solicitar uma Demonstração Gratuita
+                Quero o Otimizzi PDV
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-              </a>
-              <a
-                href={ASSINAR_ONLINE}
-                className="mt-4 sm:mt-0 sm:ml-4 border-2 border-white/70 text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-[#1e3a5f] transition-colors inline-flex items-center gap-2"
-              >
-                Assinar Online Agora
               </a>
             </div>
           </div>
@@ -145,12 +135,12 @@ export default function AutomacaoComercial() {
                 Venda no balcão, no corredor ou na porta do cliente, e acompanhe o movimento de onde estiver.
               </p>
               <a
-                href={WHATSAPP_DEMONSTRACAO}
+                href={WHATSAPP_AUTOMACAO}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-purple-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-purple-700 transition-colors shadow-md inline-block"
               >
-                Ver o app funcionando
+                Falar sobre o app
               </a>
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -227,48 +217,52 @@ export default function AutomacaoComercial() {
           </div>
         </section>
 
-        {/* ASSINE ONLINE */}
-        <section id="assinar" className="bg-white py-16 border-y border-slate-100">
+        {/* PLANOS */}
+        <section id="planos" className="py-20 bg-white border-b border-slate-100 scroll-mt-16">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-3">Assine online e comece hoje</h2>
-            <p className="text-slate-600 mb-10 max-w-2xl mx-auto">
-              Sem burocracia: escolha o plano, pague no cartão de crédito e receba o acesso na hora, por e-mail e WhatsApp.
+            <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-4">Planos do Otimizzi PDV</h2>
+            <p className="text-slate-600 mb-12 max-w-2xl mx-auto">
+              Escolha pelo porte e pelo regime tributário da sua empresa.
             </p>
-            <div className="grid gap-6 md:grid-cols-3 text-left mb-10">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
               {[
-                ["1", "Escolha o plano", "Veja os planos e o que cada um inclui."],
-                ["2", "Pague no cartão", "Mensalidade no cartão de crédito, sem fidelidade."],
-                ["3", "Crie o seu usuário", "O link chega na hora e a sua loja já nasce pronta para vender."],
-              ].map(([n, t, d]) => (
-                <div key={n} className="rounded-xl bg-slate-50 p-6 border border-slate-100">
-                  <div className="w-9 h-9 rounded-full bg-purple-600 text-white font-bold flex items-center justify-center mb-3">{n}</div>
-                  <h3 className="font-bold text-[#1e3a5f] mb-1">{t}</h3>
-                  <p className="text-sm text-slate-600">{d}</p>
+                ["MEI", "Para o microempreendedor individual.", "150"],
+                ["Microempresa Simples", "Para microempresas do Simples Nacional.", "190"],
+                ["Regime Normal", "Para empresas do regime normal.", "300"],
+              ].map(([plano, texto, preco]) => (
+                <div key={plano} className="bg-slate-50 p-7 rounded-2xl border border-slate-200 flex flex-col">
+                  <h3 className="text-xl font-bold text-[#1e3a5f] mb-1">{plano}</h3>
+                  <p className="text-slate-600 text-sm mb-6">{texto}</p>
+                  <p className="text-[#1e3a5f] mb-6 mt-auto">
+                    <span className="text-4xl font-extrabold">R$ {preco}</span>
+                    <span className="text-slate-500 text-sm">/mês</span>
+                  </p>
+                  <a
+                    href={whatsappPlano(plano)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#f5a623] text-[#1e3a5f] px-6 py-3 rounded-lg font-bold hover:bg-yellow-500 transition-colors text-center shadow-md"
+                  >
+                    Quero este plano
+                  </a>
                 </div>
               ))}
             </div>
-            <a
-              href={ASSINAR_ONLINE}
-              className="bg-[#f5a623] text-[#1e3a5f] px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-500 transition-colors shadow-md inline-block"
-            >
-              Ver Planos e Assinar
-            </a>
           </div>
         </section>
 
         {/* IMPLANTAÇÃO */}
         <section className="py-20 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-4">Da demonstração à primeira venda</h2>
+            <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-4">Da contratação à primeira venda</h2>
             <p className="text-slate-600 mb-14 max-w-2xl mx-auto">
               Você não fica sozinho na troca de sistema. A Otimizzi acompanha cada etapa.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
               {[
-                ["1", "Demonstração gratuita", "Mostramos o sistema funcionando com a realidade da sua loja."],
-                ["2", "Configuração fiscal", "Deixamos NFC-e, NF-e e o Certificado Digital prontos para emitir."],
-                ["3", "Cadastro e equipamentos", "Ajudamos com produtos, maquininhas, Pix e impressoras."],
-                ["4", "Treinamento e suporte", "Treinamos a sua equipe e seguimos com suporte local em Cruz - CE."],
+                ["1", "Configuração fiscal", "Deixamos NFC-e, NF-e e o Certificado Digital prontos para emitir."],
+                ["2", "Cadastro e equipamentos", "Ajudamos com produtos, maquininhas, Pix e impressoras."],
+                ["3", "Treinamento e suporte", "Treinamos a sua equipe e seguimos com suporte local em Cruz - CE."],
               ].map(([n, titulo, texto]) => (
                 <div key={n} className="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm">
                   <div className="w-10 h-10 rounded-full bg-purple-600 text-white font-bold flex items-center justify-center mb-4">
@@ -320,7 +314,7 @@ export default function AutomacaoComercial() {
             <div className="space-y-4">
               {[
                 ["Preciso de Certificado Digital para emitir NFC-e e NF-e?", "Sim. A emissão de nota fiscal eletrônica exige um Certificado Digital e-CNPJ válido. Como Autoridade de Registro credenciada no ITI, a Otimizzi emite o certificado e o instala no sistema para você."],
-                ["Funciona com a minha maquininha e com Pix?", "O sistema se integra a maquininhas (TEF/POS) e a instituições de pagamento como Mercado Pago e Banco Inter, com Pix confirmado na tela. Confirmamos a compatibilidade com o seu equipamento na demonstração."],
+                ["Funciona com a minha maquininha e com Pix?", "O sistema se integra a maquininhas (TEF/POS) e a instituições de pagamento como Mercado Pago e Banco Inter, com Pix confirmado na tela. Consulte a compatibilidade do seu equipamento pelo WhatsApp."],
                 ["Dá para vender pelo celular?", "Sim. O aplicativo Otimizzi PDV, para iPhone e Android, faz vendas com NFC-e e NF-e, consulta de preço e estoque e cadastro de produtos, ligado ao sistema da loja."],
                 ["Vocês ajudam a migrar do meu sistema atual?", "Sim. Acompanhamos a troca de sistema, o cadastro de produtos e o treinamento da equipe para a loja continuar vendendo."],
                 ["Como funciona o suporte?", "O suporte é feito pela equipe da Otimizzi, aqui em Cruz - CE, pelo WhatsApp (88) 9 9997-4367."],
@@ -351,12 +345,6 @@ export default function AutomacaoComercial() {
               className="bg-purple-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-purple-700 transition-colors shadow-md inline-block"
             >
               Falar com o Nosso Suporte Comercial
-            </a>
-            <a
-              href={ASSINAR_ONLINE}
-              className="mt-4 sm:mt-0 sm:ml-4 bg-[#f5a623] text-[#1e3a5f] px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-500 transition-colors shadow-md inline-block"
-            >
-              Assinar Online
             </a>
           </div>
         </section>

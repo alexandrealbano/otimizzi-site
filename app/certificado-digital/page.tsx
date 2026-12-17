@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Certificado Digital e-CPF e e-CNPJ em Cruz - CE | AR Otimizzi",
   description:
-    "A Otimizzi é Autoridade de Registro (AR) credenciada no ITI, vinculada à AC VALID. Emissão e renovação de Certificado Digital e-CPF e e-CNPJ (A1 e A3) em Cruz - CE, com validação presencial na loja ou na sua empresa.",
+    "A Otimizzi é Autoridade de Registro (AR) credenciada no ITI, vinculada à AC VALID. Emissão e renovação de Certificado Digital e-CPF e e-CNPJ (A1 e A3) em Cruz - CE, com validação presencial na nossa loja.",
   alternates: { canonical: "/certificado-digital" },
 };
 
@@ -117,7 +117,7 @@ export default function CertificadoDigital() {
                   ["🏛️", "Credenciada no ITI", "AR habilitada na Infraestrutura de Chaves Públicas Brasileira, seguindo as normas da ICP-Brasil."],
                   ["🔗", "Vinculada à AC VALID", "Certificados emitidos pela AC VALID, uma das autoridades certificadoras da ICP-Brasil."],
                   ["🧬", "Validação presencial com biometria", "Agentes de registro treinados e autorizados confirmam a sua identidade com segurança."],
-                  ["🏢", "Atendimento na sua empresa", "Fazemos a validação na nossa loja ou vamos até a sua casa ou escritório."],
+                  ["🏢", "Atendimento na nossa loja", "A validação é feita na Rua 6 de Abril, 466, Loja 08, no Centro de Cruz - CE."],
                   ["⚡", "Emissão e teste com você", "Liberada a emissão, a gente instala e testa o certificado para conferir que está tudo certo."],
                   ["🤝", "Sem intermediários", "Fale direto com a AR que vai atender você, do pedido ao certificado funcionando."],
                 ].map(([icone, titulo, texto]) => (
@@ -256,7 +256,7 @@ export default function CertificadoDigital() {
               {[
                 ["1", "Chame no WhatsApp", "Conte se é e-CPF ou e-CNPJ e para que vai usar. Indicamos o modelo certo para você."],
                 ["2", "Separe os documentos", "Enviamos a lista exata do que levar. A gente confere tudo antes, para não haver retrabalho."],
-                ["3", "Validação presencial", "Nosso agente de registro confirma a sua identidade com biometria, na loja ou na sua empresa."],
+                ["3", "Validação presencial", "Nosso agente de registro confirma a sua identidade com biometria, na nossa loja."],
                 ["4", "Emissão e instalação", "Emitimos, instalamos e testamos o certificado no seu computador ou no sistema da sua loja."],
               ].map(([n, titulo, texto]) => (
                 <div key={n} className="bg-slate-50 p-6 rounded-xl border border-slate-100 shadow-sm">
@@ -317,7 +317,7 @@ export default function CertificadoDigital() {
             <div className="space-y-4">
               {[
                 ["O que é uma Autoridade de Registro (AR)?", "É a entidade credenciada na ICP-Brasil responsável por validar presencialmente a identidade de quem solicita o certificado e encaminhar a emissão à Autoridade Certificadora. A Otimizzi é AR credenciada no ITI e vinculada à AC VALID."],
-                ["Vocês atendem na minha empresa?", "Sim. Além do atendimento na nossa loja, em Cruz - CE, fazemos a validação externa: o nosso agente de registro vai até a sua casa ou escritório. Combine pelo WhatsApp."],
+                ["Onde é feita a validação presencial?", "Na nossa loja: Rua 6 de Abril, 466, Loja 08 — Centro, Cruz - CE. Combine o atendimento pelo WhatsApp."],
                 ["Qual a diferença entre e-CPF e e-CNPJ?", "O e-CPF identifica uma pessoa física; o e-CNPJ identifica uma empresa. Para emitir nota fiscal em nome da empresa, o certificado necessário é o e-CNPJ."],
                 ["Quais documentos preciso levar?", "Em geral, documento oficial com foto e CPF do titular e, para o e-CNPJ, os documentos de constituição da empresa. Como a lista varia conforme o caso, enviamos a relação exata no atendimento pelo WhatsApp."],
                 ["Qual a validade do certificado?", "Depende do modelo escolhido. O A1 costuma ter validade de 1 ano; o A3 permite prazos maiores. Explicamos as opções disponíveis na hora de emitir."],
@@ -341,7 +341,7 @@ export default function CertificadoDigital() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-extrabold text-[#1e3a5f] mb-6">Emita seu Certificado Digital direto com a AR</h2>
             <p className="text-lg text-slate-600 mb-10">
-              Atendimento pelo WhatsApp, na sua empresa ou na nossa loja: Rua 6 de Abril, 466, Loja 08 — Centro, Cruz - CE.
+              Atendimento pelo WhatsApp e na nossa loja: Rua 6 de Abril, 466, Loja 08 — Centro, Cruz - CE.
             </p>
             <a
               href={WHATSAPP_CERTIFICADO}
